@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto PAEC - Repositorio Digital</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .banner-paec {
+            background-color: var(--azul-claro);
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 35px;
+            text-align: center;
+            border-left: 5px solid var(--azul-medio);
+        }
+
+        .banner-paec h2 {
+            color: var(--azul-oscuro);
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        .paec-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .paec-seccion {
+            background-color: var(--blanco);
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .paec-seccion:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+        }
+
+        .paec-seccion h3 {
+            color: var(--azul-oscuro);
+            font-size: 20px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--azul-claro);
+            padding-bottom: 8px;
+        }
+
+        .paec-seccion p, .paec-seccion ul {
+            font-size: 15px;
+            color: #444;
+            text-align: justify;
+        }
+
+        .paec-seccion ul {
+            list-style-position: inside;
+            padding-left: 10px;
+        }
+
+        .paec-seccion li {
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .paec-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="logo-section">
+                    <img src="https://static.wixstatic.com/media/d96502_c7db4c5616ad41848b6685843105df6d~mv2.png/v1/fill/w_226,h_234,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/d96502_c7db4c5616ad41848b6685843105df6d~mv2.png" alt="logo epo5" class="logo-institucional">
+                    <div class="titulo-escuela">
+                    <h1>Escuela Preparatoria Oficial Núm. 05</h1>
+                    <p>Almoloya de Juárez</p>
+                </div>
+            </div>
+            <div class="proyecto-info">
+                <h2>Repositorio Digital Educativo</h2>
+                <p>Proyecto PAEC</p>
+            </div>
+        </div>
+        
+        <nav>
+            <ul>
+                 <li><a href="1inicio.html">Inicio</a></li>
+                <li><a href="Proyecto-PAEC.html" class="active">Proyecto PAEC</a></li>
+                <li><a href="Pensamiento-logico-matematico.html">Pensamiento Lógico Matemático</a></li>
+                <li><a href="comprension.html">Comprensión Lectora</a></li>
+                <li><a href="estructura.html">Estructura de la Lengua</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="paec-cabecera-unica">
+            <h2>Proyecto <span>PAEC</span></h2>
+            <div class="paec-linea-decorativa"></div>
+            <p>Programa Aula, Escuela y Comunidad • Escuela Preparatoria Oficial Núm. 05</p>
+        </div>
+
+        <div class="paec-timeline-container">
+            
+            <div class="paec-timeline-item">
+                <div class="paec-timeline-indicador">
+                    <span class="paec-numero">01</span>
+                </div>
+                <div class="paec-timeline-contenido">
+                    <h3>Propósito del Proyecto</h3>
+                    <p>Diseñar y desarrollar un sitio web educativo funcional que sirva como repositorio digital de apoyo académico para estudiantes y la comunidad en general. Este espacio integra materiales multimedia didácticos elaborados de forma colaborativa para facilitar el aprendizaje autónomo.</p>
+                </div>
+            </div>
+
+            <div class="paec-timeline-item">
+                <div class="paec-timeline-indicador">
+                    <span class="paec-numero">02</span>
+                </div>
+                <div class="paec-timeline-contenido">
+                    <h3>Objetivos del Repositorio</h3>
+                    <p>Facilitar el acceso a una plataforma digital centralizada y gratuita disponible las 24 horas del día. Buscamos fortalecer los conocimientos clave de cara al examen de ingreso a la educación media superior, integrando de forma innovadora herramientas tecnológicas programadas por los propios alumnos de sexto semestre.</p>
+                </div>
+            </div>
+
+            <div class="paec-timeline-item">
+                <div class="paec-timeline-indicador">
+                    <span class="paec-numero">03</span>
+                </div>
+                <div class="paec-timeline-contenido">
+                    <h3>Beneficios del Repositorio</h3>
+                    <p>Ofrece explicaciones sencillas, videos tutoriales interactivos y archivos PDF con ejercicios prácticos descargables organizados de manera clara y accesible. Permite a los usuarios estudiar a su propio ritmo, repasar temas complejos y contar con un respaldo confiable respaldado por nuestra institución educativa.</p>
+                </div>
+            </div>
+
+            <div class="paec-timeline-item">
+                <div class="paec-timeline-indicador">
+                    <span class="paec-numero">04</span>
+                </div>
+                <div class="paec-timeline-contenido">
+                    <h3>Impacto en la Comunidad</h3>
+                    <p>Se proyecta una mejora significativa en el desempeño escolar de los aspirantes comunitarios al presentar exámenes de admisión. El repositorio actúa como un motor de equidad social y educativa en Almoloya de Juárez bajo el programa institucional Aula, Escuela y Comunidad, estrechando los lazos entre la academia y el entorno real.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <footer>
+        <p>Equipo desarrollador: <strong>"Los aguachiles"</strong></p>
+        <p>Sexto semestre - Generación 2023-2026</p>
+        <p>Fecha de elaboración: Mayo 2026</p>
+        <p>Síguenos en: <a class="social-link" href="https://www.facebook.com/EPO5.almoloya" target="_blank">Facebook</a></p>
+        <p>© Escuela Preparatoria Oficial Núm. 05</p>
+    </footer>
+
+</body>
+</html>

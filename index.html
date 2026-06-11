@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repositorio Digital Educativo - Inicio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #FFF9F9; /* Fondo crema suave */
+            font-family: 'Georgia', serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Contenedor principal con el degradado radial rosa de fondo */
+        .main-container {
+            width: 100%;
+            max-width: 600px;
+            padding: 40px 20px;
+            background: radial-gradient(circle, rgba(255,220,225,0.8) 0%, rgba(255,249,249,0) 70%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        /* Encabezado superior estilo timbre/sello postal */
+        .top-header {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        .top-header::before, .top-header::after {
+            content: "◆ ─── ✿ ─── ◆";
+            color: #E297A4;
+            font-size: 12px;
+            display: block;
+            margin: 5px 0;
+            letter-spacing: 2px;
+        }
+        .sub-tag {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #D38290;
+            font-style: italic;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* Título Principal (Reemplaza a "Un Postcard llegó") */
+        h1 {
+            font-family: 'Brush Script MT', 'Great Vibes', 'Georgia', cursive;
+            color: #C26D7C;
+            font-size: 48px;
+            font-weight: normal;
+            line-height: 1.1;
+            text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.8);
+        }
+
+        /* La Tarjeta / Postal Principal */
+        .postcard {
+            background-color: #ECA1AC; /* Rosa viejo de la postal */
+            width: 100%;
+            max-width: 420px;
+            border-radius: 4px;
+            padding: 25px;
+            box-shadow: 0 15px 35px rgba(211, 130, 144, 0.3);
+            transform: rotate(-3deg);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        .postcard:hover {
+            transform: rotate(-1deg) scale(1.02);
+        }
+
+        /* Marco de encaje simulado con CSS */
+        .lace-border {
+            border: 2px dashed rgba(255, 255, 255, 0.7);
+            outline: 6px solid #ECA1AC;
+            box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.4);
+            padding: 30px 20px;
+            height: 100%;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Texto dentro de la postal */
+        .postcard-text {
+            color: #FFFFFF;
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            font-size: 26px;
+            line-height: 1.3;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        /* Segunda postal trasera suelta (Estilo decorativo) */
+        .postcard-back {
+            background: #FFF0F2;
+            width: 100%;
+            max-width: 410px;
+            height: 220px;
+            border: 1px solid #F3D2D7;
+            box-shadow: 0 10px 25px rgba(211, 130, 144, 0.15);
+            border-radius: 2px;
+            margin-top: -60px;
+            margin-left: 20px;
+            transform: rotate(4deg);
+            z-index: -1;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Detalles del reverso de la postal (Línea divisoria y sello) */
+        .postcard-back-content {
+            display: flex;
+            height: 100%;
+        }
+        .back-left {
+            width: 60%;
+            border-right: 1px dashed #E297A4;
+            padding-right: 10px;
+            font-size: 11px;
+            color: #A67A82;
+            line-height: 1.6;
+            text-align: left;
+            font-style: italic;
+        }
+        .back-right {
+            width: 40%;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            justify-content: flex-start;
+            padding-left: 10px;
+        }
+        /* Estampa / Sello Postal */
+        .stamp {
+            width: 40px;
+            height: 48px;
+            border: 2px stroked #E297A4;
+            background: #FFFFFF;
+            outline: 2px dashed #E297A4;
+            outline-offset: -4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #E297A4;
+        }
+
+        /* Autoría abajo en la mini postal */
+        .author-tag {
+            font-size: 12px;
+            letter-spacing: 1px;
+            color: #C26D7C;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: auto;
+        }
+
+        /* Línea de corte punteada con las tijeras */
+        .cut-line {
+            width: 100%;
+            border-top: 2px dashed #E297A4;
+            margin: 40px 0 30px 0;
+            position: relative;
+        }
+        .cut-line::after {
+            content: "✂";
+            position: absolute;
+            right: 0;
+            top: -12px;
+            font-size: 18px;
+            color: #E297A4;
+            background: #FFF9F9;
+            padding-left: 5px;
+        }
+
+        /* Contenedor de interacción (Botón Inicia) */
+        .action-zone {
+            text-align: center;
+            z-index: 10;
+        }
+        .action-title {
+            font-size: 13px;
+            color: #A67A82;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        /* Botón de Entrada transformado en un lazo / corazón limpio */
+        .btn-entra {
+            background: #C26D7C;
+            color: white;
+            border: none;
+            padding: 12px 35px;
+            font-family: 'Georgia', serif;
+            font-size: 15px;
+            letter-spacing: 2px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(194, 109, 124, 0.4);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+        .btn-entra:hover {
+            background: #ECA1AC;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(194, 109, 124, 0.6);
+        }
+
+        /* Corazones decorativos flotantes de la parte inferior */
+        .heart-deco {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 25px;
+            color: #E297A4;
+            font-size: 14px;
+        }
+
+        /* ==========================================================================
+           CORRECCIÓN EXCLUSIVA PARA CELULARES (Mantiene intacto tu diseño original)
+           ========================================================================== */
+        @media (max-width: 480px) {
+            .main-container {
+                padding: 25px 15px; /* Reduce ligeramente el espacio externo en pantallas mini */
+            }
+
+            .top-header h1 {
+                font-size: 24px; /* Evita que el título principal se corte o salte raro */
+            }
+
+            /* Desactiva las rotaciones y márgenes rígidos SOLO en celulares para evitar que se salga de la pantalla */
+            .postcard, .postcard-back {
+                height: auto;
+                transform: none !important; 
+                margin-left: 0 !important;
+                margin-right: 0 !important;
+            }
+
+            .postcard {
+                height: 160px;
+                margin-bottom: 20px;
+            }
+
+            .postcard-text {
+                font-size: 18px;
+            }
+
+            /* Reacomoda el reverso de la postal de forma vertical en pantallas táctiles */
+            .postcard-back {
+                padding: 20px 15px;
+            }
+
+            .postcard-back-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .back-left {
+                width: 100%;
+                border-right: none;
+                border-bottom: 1px dashed #E8C5C8; /* Pasa la línea discontinua abajo */
+                padding-right: 0;
+                padding-bottom: 15px;
+                text-align: center;
+            }
+
+            .back-right {
+                width: 100%;
+                padding-left: 0;
+                flex-direction: row; /* Coloca el corazón y el texto alineados en horizontal */
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .stamp {
+                width: 40px;
+                height: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <header class="top-header">
+            <span class="sub-tag">Proyecto PAEC</span>
+            <h1>Repositorio Digital</h1>
+        </header>
+
+        <div class="postcard">
+            <div class="lace-border">
+                <p class="postcard-text">Invitación para<br>Explorar</p>
+            </div>
+        </div>
+
+        <div class="postcard-back">
+            <div class="postcard-back-content">
+                <div class="back-left">
+                    <p>Un espacio dedicado al conocimiento y crecimiento académico de nuestra comunidad.</p>
+                    <p style="margin-top: 10px; font-weight: bold; color: #C26D7C;">Generación 2023 - 2026</p>
+                </div>
+                <div class="back-right">
+                    <div class="stamp">♥</div>
+                    <span class="author-tag">Los aguachiles</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cut-line"></div>
+
+        <div class="action-zone">
+            <p class="action-title">¿Deseas ingresar al repositorio?</p>
+            <a href="1inicio.html" class="btn-entra">Inicia</a>
+            
+            <div class="heart-deco">
+                <span>✿</span>
+                <span>♥</span>
+                <span>✿</span>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

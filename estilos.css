@@ -1,0 +1,1007 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap');
+
+:root {
+    --bg-crema: #faf6f5;          /* Fondo base ultra suave de image_ab3b5d.jpg */
+    --rosa-empolvado: #e8c5c8;    /* Rosa viejo muy sutil para acentos */
+    --rosa-intenso: #d39fa3;       /* Tono de rosa para hover y destaques */
+    --blanco: #ffffff;
+    --texto-principal: #3a3333;  /* Marrón oscuro cenizo muy elegante */
+    --texto-secundario: #7a6e6e; /* Gris cálido para descripciones y subtítulos */
+    --font-serif: 'Cormorant Garamond', serif;
+    --font-sans: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-crema);
+    color: var(--texto-principal);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+}
+
+.top-bar {
+    background-color: #f3eae8;
+    text-align: center;
+    padding: 8px 20px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--texto-secundario);
+    border-bottom: 1px solid rgba(0,0,0,0.03);
+}
+
+header {
+    background-color: var(--blanco);
+    padding: 20px 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 15px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-institucional {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+    opacity: 0.9;
+}
+
+.titulo-escuela h1 {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 400;
+    color: var(--texto-principal);
+    line-height: 1;
+}
+
+.titulo-escuela p {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--texto-secundario);
+    margin-top: 4px;
+}
+
+.proyecto-info {
+    text-align: right;
+}
+
+.proyecto-info h2 {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--texto-secundario);
+}
+
+.proyecto-info p {
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--rosa-intenso);
+    font-weight: 500;
+}
+
+nav {
+    margin-top: 10px;
+    border-top: 1px solid #f0e6e4;
+    padding-top: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: var(--texto-principal);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: var(--rosa-intenso);
+}
+
+/* Línea inferior sutil al hacer hover (Como el botón INICIO de image_ab3b5d.jpg) */
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--rosa-intenso);
+    transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after, nav ul li a.active::after {
+    width: 100%;
+}
+
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 30px;
+}
+
+.bienvenida-container {
+    display: flex;
+    background-color: #f7efed; /* Tono beige sutil de fondo de banner */
+    border-radius: 0px; /* Estilo cuadrado editorial limpio */
+    overflow: hidden;
+    margin-bottom: 50px;
+    align-items: center;
+    min-height: 450px;
+}
+
+.bienvenida-img {
+    flex: 1.2; /* La imagen toma un poco más de espacio */
+    min-width: 50%;
+    min-height: 450px;
+    background-size: cover;
+    background-position: center;
+}
+
+.bienvenida-img {
+    flex: 1.2;
+    min-width: 50%;
+    min-height: 450px;
+    background-size: cover;
+    background-position: center;
+    background-image: url('https://static.wixstatic.com/media/d96502_cb7331c6173144829615222e03c0f218~mv2.jpg/v1/fill/w_927,h_695,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/d96502_cb7331c6173144829615222e03c0f218~mv2.jpg'); 
+}
+
+.bienvenida-texto {
+    flex: 0.8;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.bienvenida-texto h2 {
+    font-family: var(--font-serif);
+    font-size: 42px;
+    font-weight: 400;
+    color: var(--texto-principal);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+/* Span para hacer palabras cursivas y estilizadas en títulos */
+.bienvenida-texto h2 span {
+    font-style: italic;
+    color: var(--rosa-intenso);
+}
+
+.bienvenida-texto p {
+    font-size: 14px;
+    color: var(--texto-secundario);
+    text-align: left;
+    line-height: 1.8;
+}
+
+.features-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    background-color: var(--blanco);
+    padding: 30px 20px;
+    border-top: 1px solid #f0e6e4;
+    border-bottom: 1px solid #f0e6e4;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.feature-item h4 {
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    color: var(--texto-principal);
+}
+
+.feature-item p {
+    font-size: 12px;
+    color: var(--texto-secundario);
+}
+
+.mvv-titulo-seccion {
+    text-align: center;
+    font-family: var(--font-serif);
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.mvv-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.card {
+    background-color: var(--blanco);
+    padding: 40px 30px;
+    border-radius: 12px; /* Esquinas ligeramente redondeadas como las tarjetas de productos */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+    border: 1px solid #f5ebe9;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-family: var(--font-serif);
+    color: var(--texto-principal);
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.card p, .card ul {
+    font-size: 14px;
+    color: var(--texto-secundario);
+    line-height: 1.8;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card ul li {
+    margin-bottom: 8px;
+    position: relative;
+}
+
+.content-cardMat, .paec-seccion {
+    background-color: var(--blanco);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.02);
+    border: 1px solid #f5ebe9;
+    margin-bottom: 40px !important;
+}
+
+.card-header p, .content-cardMat h3, .paec-seccion h3 {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 400;
+    color: var(--texto-principal);
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+/* BOTONES EDITORIALES (Como "DESCUBRIR COLECCIÓN" de image_ab3b5d.jpg) */
+.content-cardMat a, .paec-seccion a, .btn-enviar {
+    background-color: #dfb2b6 !important; /* Color rosa viejo / empolvado sofisticado */
+    color: var(--blanco) !important;
+    padding: 10px 24px !important;
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 50px !important; /* Completamente ovalados */
+    display: inline-block;
+    border: none !important;
+    transition: all 0.3s ease !important;
+}
+
+.content-cardMat a:hover, .paec-seccion a:hover, .btn-enviar:hover {
+    background-color: #c9989c !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(223, 178, 182, 0.4) !important;
+}
+
+.acceso-rapido h3 {
+    font-family: var(--font-serif);
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--texto-principal);
+    margin-bottom: 30px;
+}
+
+.btn-area {
+    background-color: var(--blanco);
+    color: var(--texto-principal);
+    text-decoration: none;
+    width: 240px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px; /* Estilo píldora grande */
+    font-weight: 400;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid var(--rosa-empolvado);
+    transition: all 0.3s ease;
+}
+
+.btn-area:hover {
+    background-color: #fff9f9;
+    border-color: var(--rosa-intenso);
+    color: var(--rosa-intenso);
+    transform: translateY(-2px);
+}
+
+/* Banners generales de áreas */
+.banner-paec {
+    background-color: #f7efed !important;
+    padding: 50px;
+    border-radius: 12px;
+    text-align: center;
+    border: none !important;
+}
+
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #e5dad8;
+    padding: 12px 15px;
+    background-color: #fffdfd;
+    color: var(--texto-principal);
+    font-family: var(--font-sans);
+    font-size: 13px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--rosa-intenso);
+}
+
+footer {
+    background-color: #f3eae8;
+    color: var(--texto-principal);
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 12px;
+    margin-top: 80px;
+    border-top: 1px solid #eae0de;
+}
+
+footer p {
+    margin-bottom: 8px;
+    color: var(--texto-secundario);
+}
+
+footer strong {
+    color: var(--texto-principal);
+    font-weight: 500;
+}
+
+footer .social-link {
+    color: var(--rosa-intenso);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .bienvenida-container {
+        flex-direction: column;
+    }
+    .bienvenida-texto {
+        padding: 40px 20px;
+    }
+}
+
+/* Contenedor principal: los alinea de lado a lado con separación limpia */
+.botones-container {
+    display: flex;
+    justify-content: center; /* Los centra en la pantalla */
+    align-items: stretch;     /* Hace que todos tengan la misma altura si el texto se divide en dos líneas */
+    gap: 20px;               /* Separa un botón del otro para que no se peguen */
+    flex-wrap: wrap;         /* Si no caben en pantallas chicas, se bajan con elegancia */
+    margin-top: 25px;
+}
+
+/* El botón estilo píldora individual */
+.btn-area {
+    background-color: var(--blanco);
+    color: var(--texto-principal);
+    text-decoration: none;
+    
+    /* Cambiamos ancho y alto fijos por un tamaño fluido basado en padding */
+    width: 260px;            /* Un poco más ancho para que quepa bien el texto matemático */
+    padding: 18px 25px;      /* Espacio interno arriba/abajo y a los lados */
+    
+    /* Centrado perfecto del texto por dentro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    /* Detalles estéticos alineados a la referencia */
+    border-radius: 50px;     /* Mantiene la forma perfecta de cápsula */
+    font-weight: 400;
+    font-size: 11px;         /* Un puntito más chico para que se vea más fino y editorial */
+    text-transform: uppercase;
+    letter-spacing: 1.5px;   /* Separación elegante entre letras */
+    border: 1px solid var(--rosa-empolvado);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.01); /* Sombra casi invisible */
+}
+
+/* Efecto hover suave al pasar el cursor */
+.btn-area:hover {
+    background-color: #fff9f9;
+    border-color: var(--rosa-intenso);
+    color: var(--rosa-intenso);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(223, 178, 182, 0.15);
+}
+
+/* Ajustes específicos para el texto interno de las cards de inicio */
+.card p {
+    text-align: justify;
+    text-justify: inter-word;
+    margin-top: 10px;
+}
+
+.card ul {
+    text-align: center;
+    padding: 0;
+}
+
+.card ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: var(--texto-secundario);
+}
+
+/* Presentación de Títulos en Páginas Secundarias */
+.materia-presentacion {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.materia-presentacion h2 {
+    font-family: var(--font-serif);
+    font-size: 38px;
+    font-weight: 400;
+    color: var(--texto-principal);
+}
+
+.materia-presentacion h2 span {
+    font-style: italic;
+    color: var(--rosa-intenso);
+}
+
+.materia-presentacion p {
+    font-size: 14px;
+    color: var(--texto-secundario);
+    max-width: 600px;
+    margin: 10px auto 0;
+}
+
+/* Contenedor del Formulario */
+.formulario-editorial-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--blanco);
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #f5ebe9;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+
+.form-grupo {
+    margin-bottom: 20px;
+}
+
+.form-grupo label {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--texto-principal);
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+
+/* Botón de Envío Cohesivo */
+.btn-enviar-editorial {
+    background-color: #dfb2b6;
+    color: var(--blanco);
+    padding: 14px 24px;
+    text-decoration: none;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 50px;
+    display: block;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-enviar-editorial:hover {
+    background-color: #c9989c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(223, 178, 182, 0.4);
+}
+
+/* Listas estilizadas en tarjetas de Proyecto PAEC */
+.lista-editorial {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-editorial li {
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+}
+
+/* Presentación del área de estudio */
+.materia-presentacion {
+    text-align: left; /* Alineación asimétrica a la izquierda */
+    margin: 80px auto 100px 0;
+    max-width: 600px;
+}
+
+.materia-presentacion h2 {
+    font-family: var(--font-serif);
+    font-size: 48px; /* Título imponente */
+    font-weight: 400;
+    color: var(--texto-principal);
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.materia-presentacion h2 span {
+    font-style: italic;
+    color: var(--rosa-intenso);
+    font-weight: 400;
+}
+
+.materia-presentacion p {
+    font-size: 15px;
+    color: var(--texto-secundario);
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+/* El Contenedor del Tema ya NO es una tarjeta; ahora es una fila limpia de un catálogo */
+.content-cardMat {
+    background-color: transparent; /* Adiós al fondo blanco */
+    border: none;
+    border-top: 1px solid #e5d4d0; /* Una línea fina arriba que separa los temas */
+    border-radius: 0; /* Sin curvas */
+    padding: 60px 0; /* Mucho espacio libre (aire) para que respire la lectura */
+    margin-bottom: 0;
+    box-shadow: none; /* Adiós a las sombras */
+    display: grid;
+    grid-template-columns: 1fr; /* Diseño fluido */
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el cursor sobre la fila del tema */
+.content-cardMat:hover {
+    transform: none; /* No se mueve ni flota */
+    border-top-color: var(--texto-principal); /* La línea superior se oscurece sutilmente */
+}
+
+/* Título del tema al estilo de un índice de libro de arte */
+.card-header h3 {
+    font-family: var(--font-serif);
+    font-size: 32px; /* Grande, elegante, protagonista */
+    font-weight: 400;
+    color: var(--texto-principal);
+    text-align: left;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+}
+
+/* Texto descriptivo del tema */
+.content-cardMat p {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: var(--texto-secundario);
+    line-height: 1.8;
+    text-align: justify;
+    max-width: 750px; /* Limitamos el ancho para que la lectura sea cómoda */
+    margin: 0 0 35px 0;
+}
+
+/* Contenedor de enlaces minimalistas */
+.botones-flex-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 50px; /* Espacio amplio entre los enlaces */
+    align-items: center;
+    width: 100%;
+}
+
+/* Los botones ahora son enlaces de texto puro con un indicador interactivo */
+.content-cardMat a.content-cardMat.a {
+    display: inline-flex;
+    align-items: center;
+    background-color: transparent;
+    color: var(--texto-principal);
+    border: none;
+    padding: 0;
+    font-size: 11px;
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    letter-spacing: 2.5px; /* Letras muy expandidas, look muy premium */
+    font-weight: 600;
+    border-radius: 0;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    min-width: auto;
+}
+
+/* Pequeña flecha o indicador sutil antes del texto que aparece al hacer hover */
+.content-cardMat a.content-cardMat.a::before {
+    content: '→';
+    margin-right: 8px;
+    opacity: 0;
+    transform: translateX(-5px);
+    transition: all 0.3s ease;
+    color: var(--rosa-intenso);
+}
+
+/* Hover de los enlaces */
+.content-cardMat a.content-cardMat.a:hover {
+    background-color: transparent;
+    color: var(--rosa-intenso);
+}
+
+/* La flecha aparece y se desliza elegantemente */
+.content-cardMat a.content-cardMat.a:hover::before {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Estilo para el último tema del bloque: le añade una línea de cierre al final de la página */
+.content-cardMat:last-of-type {
+    border-bottom: 1px solid #e5d4d0;
+    margin-bottom: 8px;
+}
+
+/* Ajuste del contenedor del tema para soportar dos columnas */
+.content-cardMat {
+    background-color: transparent;
+    border: none;
+    border-top: 1px solid #e5d4d0; /* Línea divisoria superior fina */
+    border-radius: 0;
+    padding: 60px 0;
+    margin-bottom: 0;
+    box-shadow: none;
+    
+    /* Activamos el sistema de dos columnas */
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr; /* La columna de texto es ligeramente más ancha */
+    gap: 50px; /* Espacio de separación entre el texto y la imagen */
+    align-items: center; /* Alineación vertical perfecta */
+}
+
+/* Remarcamos la línea superior al pasar el mouse por la sección */
+.content-cardMat:hover {
+    border-top-color: var(--texto-principal);
+}
+
+/* Columna Izquierda: Ajustes de texto */
+.materia-col-izquierda {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-header h3 {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    font-weight: 400;
+    color: var(--texto-principal);
+    text-align: left;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+}
+
+.materia-col-izquierda p {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: var(--texto-secundario);
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 35px;
+    max-width: 100%;
+}
+
+/* Columna Derecha: El contenedor de la imagen */
+.materia-col-derecha {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilo Premium para la Foto */
+.materia-img-editorial {
+    width: 100%;
+    max-width: 380px;
+    height: 240px; /* Altura fija controlada para mantener simetría */
+    object-fit: cover; /* Hace que la imagen se adapte al recuadro sin deformarse */
+    border-radius: 6px; /* Curvatura muy sutil, casi imperceptible */
+    filter: sepia(0.15) contrast(0.95); /* Filtro sutil para que combine con tus tonos crema */
+    box-shadow: 0 10px 30px rgba(139, 115, 110, 0.04); /* Sombra ambiental muy suave */
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Efecto al pasar el cursor sobre el tema: la imagen cobra un poquito de vida */
+.content-cardMat:hover .materia-img-editorial {
+    transform: scale(1.02); /* Se expande milimétricamente */
+    filter: sepia(0) contrast(1); /* Recupera su color original con suavidad */
+    box-shadow: 0 15px 35px rgba(139, 115, 110, 0.08);
+}
+
+/* Cierre de línea para el último tema del bloque */
+.content-cardMat:last-of-type {
+    border-bottom: 1px solid #e5d4d0;
+}
+
+/* Cabecera centrada y elegante */
+.paec-cabecera-unica {
+    text-align: center;
+    margin: 60px auto 80px;
+    max-width: 600px;
+}
+
+.paec-cabecera-unica h2 {
+    font-family: var(--font-serif);
+    font-size: 46px;
+    font-weight: 400;
+    color: var(--texto-principal);
+    letter-spacing: -1px;
+}
+
+.paec-cabecera-unica h2 span {
+    font-style: italic;
+    color: var(--rosa-intenso);
+}
+
+/* Línea divisoria muy fina bajo el título */
+.paec-linea-decorativa {
+    width: 50px;
+    height: 1px;
+    background-color: var(--texto-principal);
+    margin: 20px auto;
+}
+
+.paec-cabecera-unica p {
+    font-size: 11px;
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--texto-secundario);
+}
+
+/* Contenedor de la línea vertical */
+.paec-timeline-container {
+    max-width: 750px;
+    margin: 0 auto 100px;
+    position: relative;
+    padding-left: 60px; /* Espacio para la línea y números a la izquierda */
+}
+
+/* La línea vertical que conecta todo el reporte */
+.paec-timeline-container::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    left: 18px;
+    width: 1px;
+    height: calc(100% - 40px);
+    background-color: #e5d4d0; /* Tono cenizo/crema muy suave */
+}
+
+/* Bloque contenedor de cada ítem */
+.paec-timeline-item {
+    position: relative;
+    margin-bottom: 70px;
+}
+
+.paec-timeline-item:last-of-type {
+    margin-bottom: 0;
+}
+
+/* Posicionamiento de los números guía */
+.paec-timeline-indicador {
+    position: absolute;
+    left: -60px;
+    top: 0;
+    width: 36px;
+    height: 36px;
+    background-color: var(--bg-crema); /* Oculta la línea de fondo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Estilo de los números flotantes */
+.paec-numero {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    font-style: italic;
+    color: var(--rosa-intenso);
+    font-weight: 400;
+}
+
+/* El bloque que contiene el texto (Limpio, sin cajas blancas ni bordes) */
+.paec-timeline-contenido {
+    background: transparent;
+    padding: 0;
+}
+
+.paec-timeline-contenido h3 {
+    font-family: var(--font-sans);
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--texto-principal);
+    margin-bottom: 14px;
+    letter-spacing: -0.3px;
+}
+
+.paec-timeline-contenido p {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: var(--texto-secundario);
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* ==========================================================================
+   HOJA DE ESTILOS ADAPTATIVA (RESPONSIVE) PARA PANTALLAS MÓVILES
+   ========================================================================== */
+
+/* Ajustes para Tablets y Teléfonos Grandes (Pantallas de 768px o menos) */
+@media (max-width: 768px) {
+    /* Reacomoda el encabezado institucional en formato vertical */
+    .header-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+    
+    .logo-section {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .proyecto-info {
+        text-align: center;
+        border-left: none;
+        padding-left: 0;
+    }
+
+    /* Ajuste de márgenes para el contenedor de bienvenida */
+    .bienvenida-container {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+    
+    .bienvenida-texto {
+        padding: 30px 20px;
+    }
+
+    /* CORRECCIÓN CRÍTICA: Cambia las materias de 2 columnas fijas a 1 sola columna vertical */
+    .content-cardMat {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px 15px;
+    }
+
+    /* Coloca la imagen arriba del texto explicativo en dispositivos móviles */
+    .materia-col-derecha {
+        order: -1;
+    }
+
+    .materia-img-editorial {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+        margin: 0 auto;
+        display: block;
+    }
+
+    /* Convierte los botones de "Video Tutorial" y "Ejercicios" en bloques independientes */
+    .botones-flex-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    /* Ajustes para la sección de Línea del Tiempo del Proyecto PAEC */
+    .paec-timeline-container {
+        padding-left: 45px;
+    }
+
+    .paec-timeline-container::before {
+        left: 15px;
+    }
+
+    .paec-timeline-indicador {
+        left: -45px;
+        width: 30px;
+        height: 30px;
+    }
+}
+
+/* Ajustes para Teléfonos Medianos y Pequeños (Pantallas de 600px o menos) */
+@media (max-width: 600px) {
+    /* Distribuye el menú de navegación para que no se amontone en filas raras */
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 15px 0;
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 8px 0;
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    /* Corrige las tarjetas de Misión, Visión y Valores */
+    .mvv-container {
+        grid-template-columns: 1fr; /* Pasa de columnas a una lista vertical */
+        gap: 20px;
+        padding: 0 10px;
+    }
+
+    /* Asegura que los botones de "Acceso rápido" no se salgan de los bordes */
+    .acceso-rapido .botones-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .btn-area {
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+    }
+}
